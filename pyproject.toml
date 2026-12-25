@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geothermal-reservoir-simulator"
+version = "1.0.0"
+description = "Lumped-parameter geothermal reservoir simulator: mass + energy balance, Arps decline, reinjection breakthrough, flash/ORC conversion, LCOE"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.6"]
+
+[project.scripts]
+geothermal-reservoir-simulator = "geothermal_reservoir_simulator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,42 @@
+{
+  "name": "high-reinjection",
+  "years": 30.0,
+  "reservoir": {
+    "volume_m3": 1500000000.0,
+    "porosity": 0.08,
+    "rock_density_kg_m3": 2700.0,
+    "rock_heat_capacity_j_kg_k": 900.0,
+    "fluid_density_kg_m3": 900.0,
+    "fluid_heat_capacity_j_kg_k": 4180.0,
+    "total_compressibility_per_pa": 1.5e-08,
+    "initial_pressure_mpa": 12.0,
+    "initial_temperature_c": 240.0,
+    "recharge_coefficient_kg_s_per_pa": 4e-05,
+    "conductive_heat_transfer_w_per_k": 500000.0,
+    "swept_fraction": 0.03,
+    "injection_temperature_c": 70.0
+  },
+  "wells": {
+    "production_wells": 6,
+    "target_rate_kg_s": 250.0,
+    "initial_rate_per_well_kg_s": 45.0,
+    "productivity_index_kg_s_per_mpa": 6.0,
+    "min_flowing_pressure_mpa": 4.0,
+    "arps_decline_per_year": 0.03,
+    "arps_b": 0.4,
+    "reinjection_fraction": 0.95,
+    "makeup_wells": []
+  },
+  "plant": {
+    "plant_type": "auto",
+    "reject_temperature_c": 40.0,
+    "capacity_factor": 0.92
+  },
+  "economics": {
+    "well_cost_usd": 4000000.0,
+    "plant_cost_usd_per_kw": 2500.0,
+    "fixed_opex_fraction_of_capex": 0.015,
+    "variable_opex_usd_per_mwh": 8.0,
+    "discount_rate": 0.08
+  }
+}
